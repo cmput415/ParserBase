@@ -1,9 +1,8 @@
-# LolCodeBase
-The base cmake setup for LolCode assignment.
+# ParserBase
 
-Author: Braedy Kuzma (braedy@ualberta.ca)  
-Updated by: Deric Cheung (dacheung@ualberta.ca)
-Updated by: Quinn Pham (qpham@ualberta.ca)
+The base cmake setup for Parser assignment.
+
+Author: CMPUT 415 (cmput415@ualberta.ca)
 
 # Usage
 ## Building

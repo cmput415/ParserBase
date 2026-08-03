@@ -11,8 +11,8 @@ lolcode::LolCodeLexer *lexer;
 
 int main(int argc, char **argv) {
     if (argc < 2) {
-        std::cout << "Missing required argument.\n"
-                  << "Required arguments: <input file path>\n";
+        std::cout << "Missing required argument." << std::endl
+                  << "Required arguments: <input file path>" << std::endl;
         return 1;
     }
 
@@ -23,6 +23,7 @@ int main(int argc, char **argv) {
     
     antlr4::CommonTokenStream tokens(lexer);
 
+    // Feed the token stream into your parser.
     for (auto token: tokens.getTokens()) {
         std::cout << "Token type: "
                   << lexer->getVocabulary().getSymbolicName(token->getType())
